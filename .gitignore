@@ -13,5 +13,15 @@ data/processed/
 models/
 # Generated reports and editor settings
 reports/*.png
+reports/packaged_predictions.csv
 .vscode/
 .dvc
+# macOS Finder metadata
+.DS_Store
+# MLflow tracking store and generated run artifacts
+mlflow.db
+mlflow.db-*
+mlruns/
+predictions_for_mlflow.csv
+# Lab manual PDFs
+*.pdf
